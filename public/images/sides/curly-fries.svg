@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="fryGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F9C74F"/>
+      <stop offset="100%" stop-color="#D48B1E"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="20" fill="#18181E"/>
+  <ellipse cx="60" cy="82" rx="42" ry="16" fill="#0A0A0D" opacity="0.5"/>
+  <!-- Red Takeout Carton Sleeve -->
+  <path d="M 34,58 L 40,88 C 40,92 80,92 80,88 L 86,58 Z" fill="#D62828"/>
+  <ellipse cx="60" cy="58" rx="26" ry="6" fill="#9E1C1C"/>
+  <circle cx="60" cy="74" r="8" fill="#FFB703"/>
+  <text x="60" y="78" fill="#D62828" font-size="9" font-weight="900" text-anchor="middle">DG</text>
+  <!-- Golden Spiral Curly Fries overflowing -->
+  <g fill="none" stroke="url(#fryGrad)" stroke-width="5" stroke-linecap="round">
+    <path d="M 44,56 Q 34,44 48,34 Q 58,46 46,58"/>
+    <path d="M 58,54 Q 52,36 68,28 Q 78,42 66,54"/>
+    <path d="M 72,56 Q 84,42 74,32 Q 64,46 76,56"/>
+    <path d="M 50,46 Q 64,38 56,26"/>
+    <path d="M 68,48 Q 80,36 86,46"/>
+  </g>
+  <!-- Seasoning specks -->
+  <circle cx="48" cy="38" r="1" fill="#D62828"/>
+  <circle cx="64" cy="32" r="1" fill="#D62828"/>
+  <circle cx="74" cy="40" r="1" fill="#D62828"/>
+</svg>

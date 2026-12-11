@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <radialGradient id="pattyBase" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#4A2111"/>
+      <stop offset="70%" stop-color="#341508"/>
+      <stop offset="100%" stop-color="#200B04"/>
+    </radialGradient>
+    <filter id="crustGlow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  <rect width="120" height="120" rx="20" fill="#18181E"/>
+  <!-- Patty Shadow -->
+  <ellipse cx="60" cy="72" rx="46" ry="24" fill="#0A0A0D" opacity="0.6"/>
+  <!-- Lacy Crispy Smash Patty -->
+  <path d="M 22,60 C 16,52 24,42 34,40 C 44,38 52,36 62,37 C 76,38 92,42 98,50 C 104,58 98,68 88,72 C 76,76 64,75 52,76 C 40,77 28,74 22,66 Z" fill="url(#pattyBase)" filter="url(#crustGlow)"/>
+  <!-- Lacy crispy crust fringe -->
+  <path d="M 18,58 Q 22,54 26,58 Q 30,52 36,54 Q 42,48 48,51 Q 56,47 64,49 Q 72,46 80,50 Q 88,48 94,54 Q 102,57 98,64 Q 92,72 84,74 Q 76,77 66,77 Q 56,79 46,78 Q 36,78 28,73 Q 18,68 18,58 Z" fill="#260D05" opacity="0.8"/>
+  <!-- Caramelized Sear Lines & Char Marks -->
+  <path d="M 32,48 Q 50,45 68,49" stroke="#1A0702" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 44,56 Q 62,54 80,57" stroke="#1A0702" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M 38,65 Q 58,63 76,66" stroke="#1A0702" stroke-width="3" stroke-linecap="round"/>
+  <!-- Glistening Juice Highlights -->
+  <ellipse cx="50" cy="48" rx="8" ry="3" fill="#8B4513" opacity="0.4"/>
+  <circle cx="58" cy="46" r="1.5" fill="#FFE0B2" opacity="0.6"/>
+  <circle cx="70" cy="54" r="1.5" fill="#FFE0B2" opacity="0.6"/>
+  <circle cx="42" cy="62" r="1.2" fill="#FFE0B2" opacity="0.5"/>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <radialGradient id="ringGrad" cx="45%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#E28E32"/>
+      <stop offset="70%" stop-color="#B85E12"/>
+      <stop offset="100%" stop-color="#7E3704"/>
+    </radialGradient>
+  </defs>
+  <rect width="120" height="120" rx="20" fill="#18181E"/>
+  <ellipse cx="60" cy="80" rx="44" ry="16" fill="#0A0A0D" opacity="0.5"/>
+  <!-- Stack of 3 Panko Battered Crispy Rings -->
+  <!-- Ring 1 -->
+  <g transform="translate(60, 68) rotate(5)">
+    <ellipse cx="0" cy="0" rx="28" ry="14" fill="url(#ringGrad)"/>
+    <ellipse cx="0" cy="0" rx="16" ry="7" fill="#18181E"/>
+    <ellipse cx="-12" cy="-4" rx="8" ry="3" fill="#F4A261" opacity="0.4"/>
+  </g>
+  <!-- Ring 2 -->
+  <g transform="translate(56, 54) rotate(-8)">
+    <ellipse cx="0" cy="0" rx="26" ry="13" fill="url(#ringGrad)"/>
+    <ellipse cx="0" cy="0" rx="14" ry="6.5" fill="#18181E"/>
+    <ellipse cx="-10" cy="-3" rx="7" ry="2.5" fill="#F4A261" opacity="0.4"/>
+  </g>
+  <!-- Ring 3 -->
+  <g transform="translate(62, 40) rotate(12)">
+    <ellipse cx="0" cy="0" rx="24" ry="12" fill="url(#ringGrad)"/>
+    <ellipse cx="0" cy="0" rx="13" ry="6" fill="#18181E"/>
+    <ellipse cx="-9" cy="-3" rx="6" ry="2.5" fill="#F4A261" opacity="0.4"/>
+  </g>
+</svg>

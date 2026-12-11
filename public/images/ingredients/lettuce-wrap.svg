@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <radialGradient id="lettuceGrad" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#80D035"/>
+      <stop offset="70%" stop-color="#55A620"/>
+      <stop offset="100%" stop-color="#34700F"/>
+    </radialGradient>
+  </defs>
+  <rect width="120" height="120" rx="20" fill="#18181E"/>
+  <ellipse cx="60" cy="74" rx="46" ry="18" fill="#0A0A0D" opacity="0.5"/>
+  <!-- Crinkled fresh lettuce wrap cup -->
+  <path d="M 22,60 C 16,42 30,30 46,34 C 54,28 66,28 74,32 C 86,28 102,38 98,54 C 104,66 94,76 80,78 C 66,80 50,78 38,76 C 24,74 18,70 22,60 Z" fill="url(#lettuceGrad)"/>
+  <!-- Leaf Veins -->
+  <path d="M 60,74 Q 60,50 56,36 M 58,56 Q 44,48 34,44 M 59,52 Q 72,46 84,42 M 60,64 Q 40,62 30,62 M 60,66 Q 78,64 88,64" stroke="#A7E662" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <radialGradient id="tomGrad" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FF3838"/>
+      <stop offset="75%" stop-color="#D61818"/>
+      <stop offset="100%" stop-color="#8E0808"/>
+    </radialGradient>
+  </defs>
+  <rect width="120" height="120" rx="20" fill="#18181E"/>
+  <ellipse cx="60" cy="74" rx="44" ry="18" fill="#0A0A0D" opacity="0.5"/>
+  <!-- Two Thick Overlapping Juicy Tomato Slices -->
+  <!-- Left Slice -->
+  <ellipse cx="46" cy="56" rx="26" ry="19" fill="url(#tomGrad)"/>
+  <ellipse cx="46" cy="56" rx="19" ry="13" fill="#A81010"/>
+  <!-- Seed Pockets -->
+  <circle cx="40" cy="52" r="3" fill="#FFC107"/>
+  <circle cx="52" cy="52" r="3" fill="#FFC107"/>
+  <circle cx="46" cy="60" r="3" fill="#FFC107"/>
+  <!-- Right Slice -->
+  <ellipse cx="72" cy="52" rx="26" ry="19" fill="url(#tomGrad)"/>
+  <ellipse cx="72" cy="52" rx="19" ry="13" fill="#A81010"/>
+  <circle cx="66" cy="48" r="3" fill="#FFC107"/>
+  <circle cx="78" cy="48" r="3" fill="#FFC107"/>
+  <circle cx="72" cy="56" r="3" fill="#FFC107"/>
+  <!-- Juicy Highlight Reflections -->
+  <ellipse cx="44" cy="48" rx="8" ry="3" fill="#FFFFFF" opacity="0.4" transform="rotate(-10 44 48)"/>
+  <ellipse cx="70" cy="44" rx="8" ry="3" fill="#FFFFFF" opacity="0.4" transform="rotate(-10 70 44)"/>
+</svg>

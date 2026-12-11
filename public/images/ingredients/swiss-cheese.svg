@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <radialGradient id="swissGrad" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFF8E1"/>
+      <stop offset="70%" stop-color="#FFE082"/>
+      <stop offset="100%" stop-color="#FFD54F"/>
+    </radialGradient>
+  </defs>
+  <rect width="120" height="120" rx="20" fill="#18181E"/>
+  <ellipse cx="60" cy="74" rx="46" ry="18" fill="#0A0A0D" opacity="0.5"/>
+  <!-- Swiss slice -->
+  <path d="M 60,34 L 92,44 C 98,52 98,64 88,72 L 60,80 L 32,72 C 22,64 22,52 28,44 Z" fill="url(#swissGrad)"/>
+  <!-- Swiss Eyes (Holes) -->
+  <ellipse cx="48" cy="50" rx="5" ry="3.5" fill="#FFCA28" stroke="#FFE082" stroke-width="1"/>
+  <ellipse cx="72" cy="56" rx="6" ry="4" fill="#FFCA28" stroke="#FFE082" stroke-width="1"/>
+  <ellipse cx="58" cy="64" rx="4" ry="2.5" fill="#FFCA28" stroke="#FFE082" stroke-width="1"/>
+  <ellipse cx="38" cy="60" rx="3" ry="2" fill="#FFCA28"/>
+  <ellipse cx="78" cy="46" rx="3.5" ry="2" fill="#FFCA28"/>
+</svg>

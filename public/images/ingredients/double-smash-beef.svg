@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <radialGradient id="pattyDark" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#4A2111"/>
+      <stop offset="100%" stop-color="#1E0A03"/>
+    </radialGradient>
+  </defs>
+  <rect width="120" height="120" rx="20" fill="#18181E"/>
+  <ellipse cx="60" cy="80" rx="46" ry="20" fill="#0A0A0D" opacity="0.6"/>
+  <!-- Bottom Patty -->
+  <path d="M 22,66 C 18,58 26,52 38,50 C 50,48 74,48 88,52 C 98,56 100,64 94,70 C 86,76 74,78 60,78 C 42,78 28,74 22,66 Z" fill="url(#pattyDark)"/>
+  <!-- Melted Cheese Layer Between -->
+  <path d="M 26,60 C 38,58 56,58 76,59 C 88,60 96,62 94,66 C 90,70 82,72 80,78 C 76,82 72,74 64,72 C 54,70 48,76 44,74 C 38,72 32,68 28,66 Z" fill="#FFA000"/>
+  <!-- Top Patty -->
+  <path d="M 24,46 C 18,40 28,34 40,32 C 54,30 76,31 88,34 C 98,38 98,46 92,52 C 84,58 72,59 58,59 C 42,59 30,54 24,46 Z" fill="url(#pattyDark)"/>
+  <!-- Sear lines -->
+  <path d="M 36,40 Q 56,38 78,41" stroke="#150501" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 42,48 Q 62,46 82,49" stroke="#150501" stroke-width="3" stroke-linecap="round"/>
+  <!-- Dripping Cheddar highlights -->
+  <path d="M 44,60 C 44,68 47,72 49,70 C 51,68 50,62 50,60 Z" fill="#FFC107"/>
+  <path d="M 76,62 C 78,72 82,74 84,70 C 86,66 84,62 82,62 Z" fill="#FFC107"/>
+</svg>

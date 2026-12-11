@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <radialGradient id="potatoRoll" cx="45%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#F2AF42"/>
+      <stop offset="60%" stop-color="#D98A1B"/>
+      <stop offset="100%" stop-color="#A65F06"/>
+    </radialGradient>
+  </defs>
+  <rect width="120" height="120" rx="20" fill="#18181E"/>
+  <ellipse cx="60" cy="74" rx="44" ry="18" fill="#0A0A0D" opacity="0.6"/>
+  <!-- Pillow-soft squared-rounded roll -->
+  <path d="M 20,64 C 18,44 32,28 60,28 C 88,28 102,44 100,64 C 98,72 88,74 60,74 C 32,74 22,72 20,64 Z" fill="url(#potatoRoll)"/>
+  <!-- Soft matte pillow highlight -->
+  <ellipse cx="54" cy="38" rx="24" ry="8" fill="#FFF2D6" opacity="0.3" transform="rotate(-5 54 38)"/>
+</svg>

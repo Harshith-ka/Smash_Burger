@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <rect width="120" height="120" rx="20" fill="#18181E"/>
+  <ellipse cx="60" cy="74" rx="44" ry="18" fill="#0A0A0D" opacity="0.5"/>
+  <!-- Mushroom Caps -->
+  <g transform="translate(42, 50)">
+    <path d="M -16,8 C -16,-6 16,-6 16,8 Z" fill="#6B4B32"/>
+    <ellipse cx="0" cy="8" rx="16" ry="4" fill="#4A301D"/>
+    <ellipse cx="-4" cy="2" rx="6" ry="2" fill="#FFFFFF" opacity="0.25"/>
+  </g>
+  <g transform="translate(74, 52)">
+    <path d="M -16,8 C -16,-6 16,-6 16,8 Z" fill="#6B4B32"/>
+    <ellipse cx="0" cy="8" rx="16" ry="4" fill="#4A301D"/>
+    <ellipse cx="-4" cy="2" rx="6" ry="2" fill="#FFFFFF" opacity="0.25"/>
+  </g>
+  <g transform="translate(58, 66)">
+    <path d="M -18,9 C -18,-7 18,-7 18,9 Z" fill="#583C25"/>
+    <ellipse cx="0" cy="9" rx="18" ry="4.5" fill="#3D2614"/>
+    <ellipse cx="-5" cy="2" rx="7" ry="2.5" fill="#FFFFFF" opacity="0.25"/>
+  </g>
+</svg>

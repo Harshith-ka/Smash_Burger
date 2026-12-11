@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <radialGradient id="bottomBun" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#E2963B"/>
+      <stop offset="70%" stop-color="#C2731C"/>
+      <stop offset="100%" stop-color="#914C09"/>
+    </radialGradient>
+  </defs>
+  <rect width="120" height="120" rx="20" fill="#18181E"/>
+  <ellipse cx="60" cy="74" rx="44" ry="18" fill="#0A0A0D" opacity="0.6"/>
+  <!-- Rounded Bun Base -->
+  <path d="M 18,52 C 18,48 30,46 60,46 C 90,46 102,48 102,52 L 100,64 C 98,74 84,78 60,78 C 36,78 22,74 20,64 Z" fill="url(#bottomBun)"/>
+  <!-- Toasted crumb top rim -->
+  <ellipse cx="60" cy="52" rx="42" ry="7" fill="#F4B768"/>
+  <ellipse cx="60" cy="52" rx="38" ry="5.5" fill="#E89F48"/>
+</svg>

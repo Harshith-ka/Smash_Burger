@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <rect width="120" height="120" rx="20" fill="#18181E"/>
+  <ellipse cx="60" cy="74" rx="44" ry="18" fill="#0A0A0D" opacity="0.5"/>
+  <!-- Crisp Purple Onion Rings -->
+  <g fill="none" stroke-linecap="round">
+    <ellipse cx="50" cy="52" rx="24" ry="16" stroke="#9C1A74" stroke-width="5" stroke-dasharray="140" stroke-dashoffset="30"/>
+    <ellipse cx="50" cy="52" rx="21" ry="13.5" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="140" stroke-dashoffset="30"/>
+    <ellipse cx="68" cy="58" rx="22" ry="14" stroke="#9C1A74" stroke-width="5" stroke-dasharray="130" stroke-dashoffset="40"/>
+    <ellipse cx="68" cy="58" rx="19.5" ry="12" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="130" stroke-dashoffset="40"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <radialGradient id="cheddarGrad" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFCA28"/>
+      <stop offset="60%" stop-color="#FF9800"/>
+      <stop offset="100%" stop-color="#E65100"/>
+    </radialGradient>
+  </defs>
+  <rect width="120" height="120" rx="20" fill="#18181E"/>
+  <ellipse cx="60" cy="74" rx="46" ry="18" fill="#0A0A0D" opacity="0.5"/>
+  <!-- Melted Cheddar Square with Drooping Corners -->
+  <path d="M 60,34 L 88,44 C 98,48 102,56 100,64 C 98,72 90,82 86,84 C 82,86 80,78 74,74 L 60,80 L 46,74 C 40,78 38,86 34,84 C 30,82 22,72 20,64 C 18,56 22,48 32,44 Z" fill="url(#cheddarGrad)"/>
+  <!-- Glossy Melted Sheen -->
+  <path d="M 44,44 L 60,38 L 76,44 L 60,50 Z" fill="#FFE082" opacity="0.6"/>
+  <circle cx="52" cy="44" r="1.5" fill="#FFFFFF" opacity="0.7"/>
+</svg>
